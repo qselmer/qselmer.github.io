@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "assets/data/publications.json + talks/registry.json",
-  "source_updated_at": "2026-11-02T20:50:27.048553+00:00",
+  "source_updated_at": "2026-11-09T21:31:51.885554+00:00",
   "count": 8,
   "canonical_count": 5,
   "standalone_count": 2,
