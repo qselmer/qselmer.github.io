@@ -1,0 +1,17 @@
+---
+title: "Tutorials"
+description: "Reproducible computational notebooks for fisheries, marine ecology, oceanography, statistics and AI."
+toc: false
+---
+
+Independent computational tutorials, with explanations, code and exercises. Each entry opens directly within this website. Downloadable notebooks are provided where available.
+
+## Statistics
+
+::: {.qs-compact-catalogue}
+- **[Modelos estado-espacio: proceso y observación](state-space/index.qmd)** · R · Quarto · Spanish · Introductory. Simulated population time series and scalar Kalman filtering. [Open tutorial](state-space/index.qmd).
+:::
+
+## More topics
+
+Fisheries, population dynamics, oceanography, marine data, ecology, biology and artificial intelligence will be listed as individual tutorials are released.
