@@ -3,7 +3,6 @@ project:
   output-dir: _site
   resources:
     - images/**
-    - tutorials/state-space/source.qmd
     - components/**
     - files/CV.pdf
     - blog/index.xml
@@ -43,8 +42,6 @@ project:
     - software/seasignals/index.qmd
     - software/pelagytics/index.qmd
     - teaching/index.qmd
-    - tutorials/index.qmd
-    - tutorials/state-space/index.qmd
     - teaching/git-github-training/index.qmd
     - honors/index.qmd
     - data/index.qmd
@@ -89,9 +86,6 @@ website:
       - href: teaching/index.qmd
         text: Teaching
         icon: mortarboard
-      - href: tutorials/index.qmd
-        text: Tutorials
-        icon: book
       - href: honors/index.qmd
         text: Honors
         icon: award

@@ -380,7 +380,7 @@ def validate_page_metadata(site: Path, redirect_files: set[Path]) -> int:
         audit = parse_page(page)
         rel = page.relative_to(site).as_posix()
         audited += 1
-        if audit.lang.lower() not in ({"en", "es"} if rel.startswith("tutorials/") else {"en"}):
+        if audit.lang.lower() != "en":
             raise RuntimeError(f"Missing/incorrect html lang on {rel}")
         if audit.h1_count != 1:
             raise RuntimeError(f"Expected exactly one h1 on {rel}; found {audit.h1_count}")
