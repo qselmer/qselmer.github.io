@@ -1,0 +1,227 @@
+---
+title: "Marine & Fisheries Modelling"
+description: "An open, progressive research and learning programme for quantitative marine science."
+toc: true
+---
+
+**Research and learning programme · Initial release · December 2026**
+
+This living programme connects mathematical foundations, reproducible computation, marine observations and fisheries management. Its geographic focus is the Humboldt Current System, with internationally transferable methods.
+
+## Objectives
+
+- Map the international landscape of marine modelling, from physical oceanography to fisheries assessment and digital twins.
+- Understand why each model is appropriate, its assumptions, equations and limits.
+- Reproduce official examples, test performance with simulation, and evaluate real-world applications.
+- Develop original scientific contributions, software extensions and publications where supported by evidence.
+
+## Study pathway
+
+| Step | Deliverable |
+|---|---|
+| 1. International survey | Verified catalogue, original references, official software and licences |
+| 2. Theory | Equations, state variables, assumptions and observation models |
+| 3. Reproduction | Minimal implementation and official example |
+| 4. Simulation | Parameter recovery, bias, coverage and sensitivity |
+| 5. Application | Data audit, fitting, diagnostics and out-of-sample validation |
+| 6. Extension | Benchmark against existing approaches; establish genuine novelty |
+| 7. Dissemination | Reproducible tutorial, code and manuscript when warranted |
+
+## Complexity framework
+
+Complexity is assessed separately for mathematical structure, statistical inference, ecological processes, computational cost and data requirements. No single ranking is universal. Broadly, coupled Earth-system and ecosystem models involve greater structural integration than integrated stock assessments, surplus production models and simple indicators. Digital twins are integration architectures, not individual models.
+
+## International catalogue
+
+The following 27 families are a **candidate inventory**, not a completed systematic review. Entries include software, mathematical families, methods and infrastructures; aliases and duplicates remain to be reconciled. No entry is marked verified solely by inclusion.
+
+### M01 · Climate and Earth system
+
+`CESM2` · `GFDL-ESM4` · `MPI-ESM` · `IPSL-CM6A-LR` · `UKESM1` · `NorESM2` · `ACCESS-ESM` · `CNRM-ESM2` · `MIROC-ES2L` · `CanESM5` · `BCC-CSM` · `EC-Earth` · `Zebiak–Cane` · `recharge oscillator` · `delayed oscillator`
+
+*Status: inventory / individual verification pending.*
+
+### M02 · Ocean circulation
+
+`NEMO` · `ROMS` · `CROCO` · `HYCOM` · `MITgcm` · `MOM6` · `FVCOM` · `SCHISM` · `FESOM` · `POP` · `MPAS-Ocean` · `POM` · `GETM` · `GOTM` · `SYMPHONIE` · `Delft3D` · `TELEMAC` · `ADCIRC` · `SHYFEM` · `MARS3D`
+
+*Status: inventory / individual verification pending.*
+
+### M03 · Waves and coastal dynamics
+
+`SWAN` · `WAVEWATCH III` · `WAM` · `XBeach` · `SWASH` · `FUNWAVE-TVD` · `MIKE 21/3` · `TPXO` · `FES`
+
+*Status: inventory / individual verification pending.*
+
+### M04 · Biogeochemistry
+
+`NPZD` · `PISCES` · `NEMURO` · `ERSEM` · `BFM` · `Fennel model` · `COBALT` · `BEC` · `Darwin` · `REcoM` · `MEDUSA` · `TOPAZ` · `WOMBAT` · `ECOSMO` · `PlankTOM` · `Eco3M` · `FABM`
+
+*Status: inventory / individual verification pending.*
+
+### M05 · Transport and connectivity
+
+`OceanParcels` · `Ichthyop` · `OpenDrift` · `CMS` · `OceanTracker` · `Ariane` · `TRACMASS` · `LTRANS` · `larval IBM` · `advection–diffusion`
+
+*Status: inventory / individual verification pending.*
+
+### M06 · Bioenergetics and life history
+
+`DEB` · `Fish Bioenergetics` · `Scope for Growth` · `von Bertalanffy` · `seasonal von Bertalanffy` · `Gompertz` · `Richards` · `logistic` · `Schnute` · `Schnute–Richards` · `bioenergetic IBM`
+
+*Status: inventory / individual verification pending.*
+
+### M07 · Mortality and recruitment
+
+`Beverton–Holt` · `Ricker` · `hockey-stick` · `Shepherd` · `Deriso–Schnute` · `Saila–Lorda` · `environmental stock–recruitment` · `regime-dependent stock–recruitment` · `Lorenzen` · `Siler` · `Gislason` · `Chen–Watanabe` · `Pauly` · `Hoenig` · `DEPM` · `AEPM`
+
+*Status: inventory / individual verification pending.*
+
+### M08 · Habitat and niche
+
+`GLM` · `GAM` · `GAMM` · `TV-GAM` · `GLMM` · `MaxEnt` · `GARP` · `ENFA` · `BIOCLIM` · `DOMAIN` · `BRT` · `Random Forest` · `XGBoost` · `SVM` · `BART` · `BIOMOD2` · `Wallace` · `NicheMapR` · `DBEM` · `dynamic occupancy`
+
+*Status: inventory / individual verification pending.*
+
+### M09 · Geostatistics
+
+`VAST` · `tinyVAST` · `sdmTMB` · `SpatialDeltaGLMM` · `TMB` · `R-INLA` · `SPDE` · `inlabru` · `spBayes` · `spNNGP` · `spTimer` · `FRK` · `gstat` · `Gaussian process` · `delta-GLMM` · `delta-GAM` · `Tweedie` · `log-Gaussian Cox process`
+
+*Status: inventory / individual verification pending.*
+
+### M10 · Community and biodiversity
+
+`HMSC` · `GJAM` · `GLLVM` · `sjSDM` · `boral` · `mvabund` · `multispecies occupancy` · `multispecies N-mixture` · `dynamic JSDM` · `RDA` · `CCA` · `NMDS` · `RLQ` · `fourth-corner`
+
+*Status: inventory / individual verification pending.*
+
+### M11 · Hydroacoustics
+
+`KRM` · `DWBA` · `SDWBA` · `Kirchhoff approximation` · `target strength` · `echo integration` · `design-based estimation` · `model-based estimation` · `acoustic mixture models` · `Echopype` · `Echoview` · `Matecho` · `StoX` · `Rstox`
+
+*Status: inventory / individual verification pending.*
+
+### M12 · Data-limited assessment
+
+`CMSY` · `AMSY` · `Catch-MSY` · `DB-SRA` · `DCAC` · `SRA` · `OCOM` · `SSCOM` · `COM-SIR` · `LBSPR` · `LBB` · `LIME` · `LBPA` · `LBRA` · `AIM` · `PSA` · `SAFE`
+
+*Status: inventory / individual verification pending.*
+
+### M13 · Surplus production
+
+`Schaefer` · `Fox` · `Pella–Tomlinson` · `Fletcher` · `ASPIC` · `JABBA` · `JABBA-Select` · `SPiCT` · `BSPM` · `BSM` · `MPB` · `time-varying SPM` · `environmental SPM`
+
+*Status: inventory / individual verification pending.*
+
+### M14 · Structured stock assessment
+
+`SS3` · `WHAM` · `SAM` · `smsR` · `FIMS` · `CASAL` · `Casal2` · `MULTIFAN-CL` · `JJM` · `ASAP` · `AMAK` · `BAM` · `a4a` · `iSCAM` · `SCAM` · `Coleraine` · `Gmacs` · `VPA` · `XSA` · `ADAPT-VPA` · `CSA` · `SCAA` · `SCLA` · `SSS` · `delay-difference` · `ELEFAN` · `Thompson–Bell` · `LCA` · `YPR` · `SPR`
+
+*Status: inventory / individual verification pending.*
+
+### M15 · Multispecies and size spectra
+
+`Gadget3` · `CEATTLE` · `SMS` · `MSVPA` · `MSFOR` · `MSCAA` · `HYDRA` · `MULTSPEC` · `BORMICON` · `Mizer` · `therMizer` · `LeMans` · `FishSUMS` · `MICE` · `ESAM` · `Lotka–Volterra`
+
+*Status: inventory / individual verification pending.*
+
+### M16 · Food webs and ecosystems
+
+`Ecopath` · `Ecosim` · `Ecospace` · `OSMOSE` · `Atlantis` · `EcoOcean` · `APECOSM` · `SEAPODYM` · `BOATS` · `FEISTY` · `FEAST` · `DPBM` · `POEM` · `Madingley` · `NEMURO.FISH` · `ECOTRAN` · `qualitative networks`
+
+*Status: inventory / individual verification pending.*
+
+### M17 · Fleet dynamics and bioeconomics
+
+`Gordon–Schaefer` · `Clark` · `DISPLACE` · `ISIS-Fish` · `FishRent` · `IAM` · `FLBEIA` · `FCUBE` · `SIMFISH` · `random utility` · `discrete choice` · `agent-based models` · `gravity models` · `stochastic frontier` · `DEA`
+
+*Status: inventory / individual verification pending.*
+
+### M18 · Management strategy evaluation
+
+`openMSE` · `MSEtool` · `DLMtool` · `SAMtool` · `FLR` · `ss3sim` · `MERA` · `AMPLE` · `FishPath` · `ecosystem MSE` · `climate-informed MSE` · `spatial MSE`
+
+*Status: inventory / individual verification pending.*
+
+### M19 · Marine spatial planning
+
+`Marxan` · `Marxan with Zones` · `Marxan Connect` · `Zonation` · `prioritizr` · `InVEST` · `C-Plan` · `ConsNet` · `cumulative impacts`
+
+*Status: inventory / individual verification pending.*
+
+### M20 · Dynamic statistics
+
+`ARIMA` · `SARIMA` · `ARIMAX` · `VAR` · `MARSS` · `DFA` · `DFM` · `DLM` · `BSTS` · `random walk` · `Ornstein–Uhlenbeck` · `HMM` · `Markov switching` · `dynamic GAM` · `SETAR` · `STAR` · `Bayesian change point` · `PELT` · `BFAST` · `wavelets` · `EDM` · `Simplex` · `S-map` · `CCM` · `GP-EDM`
+
+*Status: inventory / individual verification pending.*
+
+### M21 · Artificial intelligence
+
+`Random Forest` · `XGBoost` · `LightGBM` · `CatBoost` · `SVM` · `MLP` · `CNN` · `U-Net` · `YOLO` · `LSTM` · `GRU` · `TCN` · `Transformer` · `GNN` · `autoencoder` · `VAE` · `PINN` · `neural ODE` · `neural SDE` · `hybrid ML` · `reinforcement learning`
+
+*Status: inventory / individual verification pending.*
+
+### M22 · Animal movement
+
+`Correlated random walk` · `Brownian bridge` · `dynamic Brownian bridge` · `step selection` · `integrated step selection` · `resource selection` · `state-space movement` · `continuous-time movement` · `HMM movement` · `IBM`
+
+*Status: inventory / individual verification pending.*
+
+### M23 · Genetics and population structure
+
+`STRUCTURE` · `ADMIXTURE` · `DAPC` · `MIGRATE-N` · `BayesAss` · `fastsimcoal2` · `dadi` · `SLiM` · `msprime` · `isolation-by-distance` · `seascape genetics` · `close-kin mark-recapture`
+
+*Status: inventory / individual verification pending.*
+
+### M24 · Pollution and environmental impacts
+
+`MEDSLIK-II` · `GNOME` · `OpenOil` · `WASP` · `AQUATOX` · `OMEGA` · `TKTD` · `GUTS` · `DEBtox` · `microplastic transport`
+
+*Status: inventory / individual verification pending.*
+
+### M25 · Aquaculture
+
+`FARM` · `DEPOMOD` · `NewDEPOMOD` · `AquaModel` · `DEB aquaculture` · `population balance` · `carrying capacity` · `IMTA` · `SIR`
+
+*Status: inventory / individual verification pending.*
+
+### M26 · Data assimilation and uncertainty
+
+`Kalman filter` · `EKF` · `UKF` · `EnKF` · `ensemble smoother` · `particle filter` · `particle MCMC` · `3D-Var` · `4D-Var` · `hierarchical Bayes` · `integrated population models` · `model averaging` · `stacking` · `ABC` · `Sobol`
+
+*Status: inventory / individual verification pending.*
+
+### M27 · Digital twins
+
+`European DTO` · `EDITO` · `ILIAD` · `DITTO` · `fisheries digital twins` · `ecosystem digital twins` · `hybrid digital twins` · `operational forecasting`
+
+*Status: inventory / individual verification pending.*
+
+## First model dossier
+
+[SS3 — Stock Synthesis: monthly assessment of short-lived fish](ss3/index.qmd)
+
+## Research roadmap
+
+| Priority | Model | Scientific question | Status |
+|---|---|---|---|
+| 1 | SS3 | Does monthly resolution improve anchovy assessment? | Protocol outlined |
+| 2 | sdmTMB / VAST | How does spatial modelling change acoustic abundance indices? | Planned |
+| 3 | JABBA / SPiCT | How robust are assessments under reduced data availability? | Planned |
+| 4 | WHAM / SAM | Can nonstationary recruitment and productivity be identified? | Planned |
+| 5 | Gadget3 / Mizer | How do size structure and ecological interactions affect dynamics? | Planned |
+| 6 | openMSE | Which harvest rules perform under environmental variability? | Planned |
+| 7 | OSMOSE / EwE | How do fishing and climate interact at ecosystem scale? | Planned |
+
+## Discovery sources
+
+- [NOAA Fisheries Integrated Toolbox](https://noaa-fisheries-integrated-toolbox.github.io/)
+- [FishMIP](https://fishmip.org/)
+- [FLR](https://flr-project.org/)
+- [Copernicus Marine](https://marine.copernicus.eu/)
+- [ICES](https://www.ices.dk/)
+- [openMSE](https://docs.openmse.com/)
+
+## Research integrity
+
+The public programme uses simulated, open or explicitly authorised data. Restricted institutional observations and unpublished results will not be released without permission. Proposed papers are research questions, not completed or accepted publications. Individual entries will document sources, versions, licences, limitations and validation status.
