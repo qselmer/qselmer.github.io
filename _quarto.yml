@@ -41,6 +41,8 @@ project:
     - software/humboldt-ocean-watch/index.qmd
     - software/seasignals/index.qmd
     - software/pelagytics/index.qmd
+    - marine-modelling/index.qmd
+    - marine-modelling/ss3/index.qmd
     - teaching/index.qmd
     - teaching/git-github-training/index.qmd
     - honors/index.qmd
@@ -98,6 +100,9 @@ website:
       - text: More
         icon: three-dots
         menu:
+          - href: marine-modelling/index.qmd
+            text: Marine Modelling
+            icon: diagram-3
           - href: data/index.qmd
             text: Data
             icon: database
