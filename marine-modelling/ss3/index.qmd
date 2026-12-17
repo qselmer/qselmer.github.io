@@ -1,0 +1,85 @@
+---
+title: "SS3 · Stock Synthesis"
+description: "A research protocol for monthly assessment of short-lived pelagic fish."
+toc: true
+---
+
+[Back to the modelling programme](../index.qmd)
+
+**Status: study protocol; empirical results pending.**
+
+## Why Stock Synthesis?
+
+SS3 integrates catches, abundance indices, age and length compositions, growth, mortality, recruitment and selectivity in a statistical population model. It is appropriate when the available observations can constrain the demographic processes of interest.
+
+## Foundations
+
+For a simplified age-structured model with rates expressed per year and time step $\\Delta t$ in years,
+
+$$
+N_{a+1,t+1}=N_{a,t}\\exp[-(M_{a,t}+F_{a,t})\\Delta t].
+$$
+
+Here the age index advances by one time-step class; recruitment and the plus group require separate equations. The catch in numbers over an interval under constant rates is
+
+$$
+C_{a,t}=N_{a,t}\\frac{F_{a,t}}{M_{a,t}+F_{a,t}}\\left(1-\\exp[-(M_{a,t}+F_{a,t})\\Delta t]\\right).
+$$
+
+These are illustrative equations, not a full specification of SS3.
+
+## Learning and implementation
+
+| Stage | Task | Status |
+|---|---|---|
+| 1 | Read the official documentation and identify the version | Pending |
+| 2 | Reproduce an official example | Pending |
+| 3 | Build a minimal monthly simulator | Pending |
+| 4 | Compare annual, seasonal and monthly formulations | Planned |
+| 5 | Audit catches, acoustic indices and length compositions | Planned |
+| 6 | Fit and diagnose alternative models | Planned |
+| 7 | Conduct simulation-based validation and retrospective analysis | Planned |
+| 8 | Release reproducible examples and manuscript | Planned |
+
+## Research programme
+
+### SS3-01 — Monthly stock assessment
+
+**Question:** How does temporal aggregation affect inference for short-lived Peruvian anchovy in the north-central stock?
+
+Compare a conventional annual model, a seasonal configuration and a rescaled monthly computational-year configuration. Keep the underlying biological assumptions comparable. Verify mortality and growth units, spawning timing, recruitment scaling, age classes, plus groups, observation timing and reference points. Use simulated populations with known parameters to assess bias, interval coverage and retrospective behaviour.
+
+### SS3-02 — Environmental effects
+
+Evaluate competing hypotheses for environmental effects on recruitment, growth, mortality or catchability. Fit parsimonious alternatives before considering simultaneous effects. Assess identifiability and prediction using time-blocked validation.
+
+### SS3-03 — Time-varying selectivity
+
+Compare constant and seasonal or regime-dependent selectivity. Quantify uncertainty and consequences for estimates of fishing mortality, recruitment and biomass.
+
+### SS3-04 — Growth and natural mortality
+
+Assess alternative time-varying growth and natural mortality formulations using biological observations, sensitivity analyses and simulation. Separate the two processes when they cannot be independently identified.
+
+### SS3-05 — Acoustic observation models
+
+Compare conventional acoustic indices with geostatistical indices from VAST or sdmTMB, including uncertainty and consistency of spatial coverage.
+
+### SS3-06 — Methodological extension
+
+Identify limitations of existing seasonal configurations before changing source code. A new implementation is justified only if benchmarks demonstrate a limitation that cannot be resolved through supported configuration.
+
+### SS3-07 — Management strategy evaluation
+
+Test candidate harvest control rules in closed-loop simulations, including seasonal recruitment and environmental variability.
+
+## Official resources
+
+- [SS3 source code](https://github.com/nmfs-ost/ss3-source-code)
+- [Stock Synthesis documentation](https://nmfs-ost.github.io/ss3-doc/)
+- [r4ss](https://github.com/r4ss/r4ss)
+- [ss3sim](https://github.com/ss3sim/ss3sim)
+
+## Publication criteria
+
+A monthly configuration alone is not sufficient evidence of novelty. The scientific contribution must establish when and why temporal resolution matters, demonstrate uncertainty and performance under controlled experiments, and distinguish software configuration from a genuine methodological extension.
